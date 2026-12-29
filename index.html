@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NovaAmbienta | Kuhinje i enterijeri po mjeri, Sarajevo</title>
+  <meta name="description" content="NovaAmbienta Sarajevo. Kuhinje, namještaj i poslovni prostori po mjeri. Izaberite prostor, složite ga u 3D i ponesite nacrt u salon.">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/font/serif.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/font/sans.woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="slaganje.css">
+  <link rel="stylesheet" href="stranice.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="js/geometrija.js" defer></script>
+  <script src="js/podaci.js" defer></script>
+  <script src="js/katalog.js" defer></script>
+  <script src="js/model.js" defer></script>
+  <script src="js/raspored.js" defer></script>
+  <script src="js/slaganje.js" defer></script>
+  <script defer src="js/dom.js"></script>
+  <script src="js/sazetak.js" defer></script>
+  <script src="js/tlocrt.js" defer></script>
+  <script src="js/naslovna.js" defer></script>
+  <script src="js/komadi.js" defer></script>
+  <script src="js/otvori3d.js" defer></script>
+  <script src="js/maketa.js" defer></script>
+  <script src="js/prenos.js" defer></script>
+  <script src="js/pdf.js" defer></script>
+  <script src="js/slagac.js" defer></script>
+  <script src="js/dom-prikaz.js" defer></script>
+  <script src="js/planer.js" defer></script>
+  <script src="js/podaci-ref.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="js/podaci-blog.js" defer></script>
+  <script src="js/utisci.js" defer></script>
+  <script src="js/stranice.js" defer></script>
+</head>
+<body>
+<a class="preskoci" href="#sadrzaj">Preskoči na sadržaj</a>
+
+<header class="glava" id="glava"><div class="red glava-red">
+  <a class="znak" href="#pocetak" aria-label="NovaAmbienta, početna">Nova<span>Ambienta</span><i></i></a>
+  <nav id="meni" class="meni" aria-label="Glavna navigacija"><a href="#planer">Planer</a><a href="#proizvodi">Proizvodi</a><a href="#poslovni">Poslovni prostori</a><a href="#kljuc-u-ruke">Ključ u ruke</a><a href="#reference">Reference</a><a href="#utisci">Utisci</a><a href="#blog">Blog</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="dugme" href="#planer">Složi prostor</a>
+  <button class="meni-dugme" id="meni-dugme" type="button" aria-expanded="false" aria-controls="meni" aria-label="Meni"><i></i><i></i></button>
+</div></header>
+
+<main id="sadrzaj">
+<section class="hero" id="pocetak" aria-labelledby="naslov">
+  <div class="hero-kadar" id="hero-kadar">
+    <picture><source media="(max-width: 767px)" srcset="assets/naslovna-m.webp"><img id="hero-foto" src="assets/naslovna.webp" width="1920" height="1080" fetchpriority="high" alt="Realizovana kuhinja sa sivim visokim elementima, drvenim donjim frontama i trpezarijskim stolom s bordo stolicama"></picture>
+    <canvas id="hero-platno" aria-hidden="true"></canvas>
+  </div>
+  <div class="red hero-red">
+    <div class="hero-tekst">
+      <h1 id="naslov">Kuhinje i enterijeri po vašoj mjeri.</h1>
+      <p>Izaberite prostor i za nekoliko sekundi ga vidite složenog u 3D. Zatim ga prilagodite sebi i ponesite u salon.</p>
+      <div class="radnje"><a class="dugme veliko" href="#planer">Složi svoj prostor</a><a class="dugme veliko okvir" href="#radovi">Pogledaj radove</a></div>
+    </div>
+  </div>
+  <p class="hero-potpis">Realizovana kuhinja iz portfolija NovaAmbiente</p>
+</section>
+
+<section class="odjeljak planer" id="planer" aria-labelledby="planer-n"><div class="red siri">
+  <div class="uvod"><h2 id="planer-n" tabindex="-1">Isplanirajte svoj dom.</h2><p>Izaberite prostor i odmah ga vidite složenog. Elemente, boje i mjere mijenjate redom kojim želite.</p></div>
+  <noscript><p class="obavijest">Za interaktivnu skicu potreban je JavaScript. Mjere i želje možete poslati i direktno na <a href="mailto:info@novaambienta.com?subject=Upit%20za%20prostor%20po%20mjeri">info@novaambienta.com</a> ili pozvati +387 33 208 534.</p></noscript>
+  <div id="planer-radni" class="samo-js"></div>
+</div></section>
+
+<section class="odjeljak tri" id="tri-koraka" aria-labelledby="tri-n"><div class="red">
+  <h2 id="tri-n">Ovako radi planer</h2>
+  <ol class="tri-l">
+    <li><div class="tri-s tri-1" aria-hidden="true"><img src="assets/radovi/drvo-m.webp" width="760" height="504" loading="lazy" alt=""><img src="assets/radovi/spavaca-zid-m.webp" width="760" height="502" loading="lazy" alt=""><img src="assets/radovi/kupatilo-letvice-m.webp" width="760" height="502" loading="lazy" alt=""><img src="assets/radovi/dnevni-svijetli-m.webp" width="760" height="503" loading="lazy" alt=""></div><h3>Izaberite prostor</h3><p>Otvara se već složen, po uzoru na izvedene radove.</p></li>
+    <li><div class="tri-s ogled-prikaz" id="ogled-prikaz"><canvas id="ogled-platno" role="img" aria-label="Zelena retro kuhinja u 3D prikazu"></canvas><div id="ogled-svg" aria-hidden="true"></div></div><h3>Mijenjajte</h3><p>Mjere, boje i raspored. <a class="veza" href="#planer" id="ogled-dugme">Isprobajte na oglednoj kuhinji</a></p></li>
+    <li><div class="tri-s tri-3" aria-hidden="true"><div class="tri-papir"><b>Nova<span>Ambienta</span></b><div id="tri-nacrt"></div><i></i><i></i><i></i></div></div><h3>Ponesite PDF u salon</h3><p>Nacrt s mjerama i popisom elemenata, za prvi razgovor s timom.</p></li>
+  </ol>
+</div></section>
+<section class="odjeljak" id="radovi" aria-labelledby="radovi-n"><div class="red">
+  <div class="uvod"><h2 id="radovi-n">Realizovani radovi</h2><p>Otvorite rad i složite takvu kuhinju ili sobu prema svojim mjerama. Možete uzeti i dijelove s više radova.</p></div>
+  <div class="filteri samo-js"><div role="group" aria-label="Tip prostora" id="filter-tip" class="cipovi"></div><div role="group" aria-label="Stil kuhinje" id="filter-stil" class="cipovi manji" hidden></div></div>
+  <p class="skriveno" role="status" id="filter-stanje"></p>
+  <div class="mreza-radova" id="mreza"><!--kartice-->
+    <article class="kartica" data-id="siva-hrast"><button type="button" class="kartica-slika" data-otvori="siva-hrast" aria-label="Otvori rad: Siva kuhinja s drvenim donjim frontama"><img src="assets/radovi/siva-hrast-m.webp" width="760" height="428" loading="lazy" decoding="async" alt="Kuhinja u niši s trpezarijskim stolom i bordo stolicama"></button><h3>Siva kuhinja s drvenim donjim frontama</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="siva-hrast" aria-describedby="k-siva-hrast">Dodaj kao inspiraciju</button><span hidden id="k-siva-hrast">Siva kuhinja s drvenim donjim frontama</span></article>
+    <article class="kartica" data-id="drvo"><button type="button" class="kartica-slika" data-otvori="drvo" aria-label="Otvori rad: Kuhinja prirodnog izgleda drveta"><img src="assets/radovi/drvo-m.webp" width="760" height="504" loading="lazy" decoding="async" alt="Kuhinja uz staklenu stijenu"></button><h3>Kuhinja prirodnog izgleda drveta</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="drvo" aria-describedby="k-drvo">Dodaj kao inspiraciju</button><span hidden id="k-drvo">Kuhinja prirodnog izgleda drveta</span></article>
+    <article class="kartica" data-id="tamna"><button type="button" class="kartica-slika" data-otvori="tamna" aria-label="Otvori rad: Tamna kuhinja sa šankom i barskim stolicama"><img src="assets/radovi/tamna-m.webp" width="760" height="533" loading="lazy" decoding="async" alt="Pogled iz boravka prema šanku"></button><h3>Tamna kuhinja sa šankom i barskim stolicama</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="tamna" aria-describedby="k-tamna">Dodaj kao inspiraciju</button><span hidden id="k-tamna">Tamna kuhinja sa šankom i barskim stolicama</span></article>
+    <article class="kartica" data-id="kamen"><button type="button" class="kartica-slika" data-otvori="kamen" aria-label="Otvori rad: Kuhinja s otokom i pločom mramornog izgleda"><img src="assets/radovi/kamen-m.webp" width="760" height="428" loading="lazy" decoding="async" alt="Otok ispred zida s visokim elementima"></button><h3>Kuhinja s otokom i pločom mramornog izgleda</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="kamen" aria-describedby="k-kamen">Dodaj kao inspiraciju</button><span hidden id="k-kamen">Kuhinja s otokom i pločom mramornog izgleda</span></article>
+    <article class="kartica" data-id="bijela-l"><button type="button" class="kartica-slika" data-otvori="bijela-l" aria-label="Otvori rad: Bijela kuhinja u L rasporedu"><img src="assets/radovi/bijela-l-m.webp" width="760" height="504" loading="lazy" decoding="async" alt="Ugao s pločom za kuhanje i sudoperom"></button><h3>Bijela kuhinja u L rasporedu</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="bijela-l" aria-describedby="k-bijela-l">Dodaj kao inspiraciju</button><span hidden id="k-bijela-l">Bijela kuhinja u L rasporedu</span></article>
+    <article class="kartica" data-id="retro-otok"><button type="button" class="kartica-slika" data-otvori="retro-otok" aria-label="Otvori rad: Bijela retro kuhinja s otokom"><img src="assets/radovi/retro-otok-m.webp" width="760" height="512" loading="lazy" decoding="async" alt="Otok u sredini kuhinje"></button><h3>Bijela retro kuhinja s otokom</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="retro-otok" aria-describedby="k-retro-otok">Dodaj kao inspiraciju</button><span hidden id="k-retro-otok">Bijela retro kuhinja s otokom</span></article>
+    <article class="kartica" data-id="klasicna"><button type="button" class="kartica-slika" data-otvori="klasicna" aria-label="Otvori rad: Bijela klasična kuhinja s vitrinama"><img src="assets/radovi/klasicna-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Kuhinja uz trpezarijski sto"></button><h3>Bijela klasična kuhinja s vitrinama</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="klasicna" aria-describedby="k-klasicna">Dodaj kao inspiraciju</button><span hidden id="k-klasicna">Bijela klasična kuhinja s vitrinama</span></article>
+    <article class="kartica" data-id="zelena-retro"><button type="button" class="kartica-slika" data-otvori="zelena-retro" aria-label="Otvori rad: Zelena retro kuhinja"><img src="assets/radovi/zelena-retro-m.webp" width="760" height="569" loading="lazy" decoding="async" alt="Radni zid s napom i vitrinom"></button><h3>Zelena retro kuhinja</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="zelena-retro" aria-describedby="k-zelena-retro">Dodaj kao inspiraciju</button><span hidden id="k-zelena-retro">Zelena retro kuhinja</span></article>
+    <article class="kartica" data-id="crna-drvo"><button type="button" class="kartica-slika" data-otvori="crna-drvo" aria-label="Otvori rad: Crna kuhinja s drvetom i otokom"><img src="assets/radovi/crna-drvo-m.webp" width="760" height="503" loading="lazy" decoding="async" alt="Radni zid s otvorenom drvenom nišom"></button><h3>Crna kuhinja s drvetom i otokom</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="crna-drvo" aria-describedby="k-crna-drvo">Dodaj kao inspiraciju</button><span hidden id="k-crna-drvo">Crna kuhinja s drvetom i otokom</span></article>
+    <article class="kartica" data-id="hrast-mermer"><button type="button" class="kartica-slika" data-otvori="hrast-mermer" aria-label="Otvori rad: Bijela i drvena kuhinja sa svijetlom pločom"><img src="assets/radovi/hrast-mermer-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Ugao s visokim elementima"></button><h3>Bijela i drvena kuhinja sa svijetlom pločom</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="hrast-mermer" aria-describedby="k-hrast-mermer">Dodaj kao inspiraciju</button><span hidden id="k-hrast-mermer">Bijela i drvena kuhinja sa svijetlom pločom</span></article>
+    <article class="kartica" data-id="bijeli-otok"><button type="button" class="kartica-slika" data-otvori="bijeli-otok" aria-label="Otvori rad: Bijela kuhinja s velikim otokom"><img src="assets/radovi/bijeli-otok-m.webp" width="760" height="586" loading="lazy" decoding="async" alt="Otok i zid s visokim elementima"></button><h3>Bijela kuhinja s velikim otokom</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="bijeli-otok" aria-describedby="k-bijeli-otok">Dodaj kao inspiraciju</button><span hidden id="k-bijeli-otok">Bijela kuhinja s velikim otokom</span></article>
+    <article class="kartica" data-id="zelena-trpezarija"><button type="button" class="kartica-slika" data-otvori="zelena-trpezarija" aria-label="Otvori rad: Zelena kuhinja s trpezarijom"><img src="assets/radovi/zelena-trpezarija-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Drvena radna ploča s crnim sudoperom"></button><h3>Zelena kuhinja s trpezarijom</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="zelena-trpezarija" aria-describedby="k-zelena-trpezarija">Dodaj kao inspiraciju</button><span hidden id="k-zelena-trpezarija">Zelena kuhinja s trpezarijom</span></article>
+    <article class="kartica" data-id="zelenkasta"><button type="button" class="kartica-slika" data-otvori="zelenkasta" aria-label="Otvori rad: Ravna kuhinja u sivozelenoj boji"><img src="assets/radovi/zelenkasta-m.webp" width="760" height="558" loading="lazy" decoding="async" alt="Cijeli radni zid"></button><h3>Ravna kuhinja u sivozelenoj boji</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="zelenkasta" aria-describedby="k-zelenkasta">Dodaj kao inspiraciju</button><span hidden id="k-zelenkasta">Ravna kuhinja u sivozelenoj boji</span></article>
+    <article class="kartica" data-id="siva-zlatna"><button type="button" class="kartica-slika" data-otvori="siva-zlatna" aria-label="Otvori rad: Siva kuhinja sa zlatnim ručkama"><img src="assets/radovi/siva-zlatna-m.webp" width="760" height="520" loading="lazy" decoding="async" alt="Kuhinja s visećom rasvjetom"></button><h3>Siva kuhinja sa zlatnim ručkama</h3><p class="kartica-tip">Kuhinja</p><button type="button" class="veza samo-js" data-dodaj-rad="siva-zlatna" aria-describedby="k-siva-zlatna">Dodaj kao inspiraciju</button><span hidden id="k-siva-zlatna">Siva kuhinja sa zlatnim ručkama</span></article>
+    <article class="kartica" data-id="dnevni-drvo"><button type="button" class="kartica-slika" data-otvori="dnevni-drvo" aria-label="Otvori rad: Dnevni boravak s TV zidom"><img src="assets/radovi/dnevni-drvo-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="TV zid i pogled prema terasi"></button><h3>Dnevni boravak s TV zidom</h3><p class="kartica-tip">Dnevni boravak</p><button type="button" class="veza samo-js" data-dodaj-rad="dnevni-drvo" aria-describedby="k-dnevni-drvo">Dodaj kao inspiraciju</button><span hidden id="k-dnevni-drvo">Dnevni boravak s TV zidom</span></article>
+    <article class="kartica" data-id="biblioteka"><button type="button" class="kartica-slika" data-otvori="biblioteka" aria-label="Otvori rad: Kućna biblioteka"><img src="assets/radovi/biblioteka-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Zid s policama za knjige"></button><h3>Kućna biblioteka</h3><p class="kartica-tip">Dnevni boravak</p><button type="button" class="veza samo-js" data-dodaj-rad="biblioteka" aria-describedby="k-biblioteka">Dodaj kao inspiraciju</button><span hidden id="k-biblioteka">Kućna biblioteka</span></article>
+    <article class="kartica" data-id="dnevni-svijetli"><button type="button" class="kartica-slika" data-otvori="dnevni-svijetli" aria-label="Otvori rad: Svijetli dnevni boravak"><img src="assets/radovi/dnevni-svijetli-m.webp" width="760" height="503" loading="lazy" decoding="async" alt="Boravak s vitrinama"></button><h3>Svijetli dnevni boravak</h3><p class="kartica-tip">Dnevni boravak</p><button type="button" class="veza samo-js" data-dodaj-rad="dnevni-svijetli" aria-describedby="k-dnevni-svijetli">Dodaj kao inspiraciju</button><span hidden id="k-dnevni-svijetli">Svijetli dnevni boravak</span></article>
+    <article class="kartica" data-id="spavaca-topla"><button type="button" class="kartica-slika" data-otvori="spavaca-topla" aria-label="Otvori rad: Spavaća soba s velikim ogledalom"><img src="assets/radovi/spavaca-topla-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Krevet i plakar s ogledalom"></button><h3>Spavaća soba s velikim ogledalom</h3><p class="kartica-tip">Spavaća soba</p><button type="button" class="veza samo-js" data-dodaj-rad="spavaca-topla" aria-describedby="k-spavaca-topla">Dodaj kao inspiraciju</button><span hidden id="k-spavaca-topla">Spavaća soba s velikim ogledalom</span></article>
+    <article class="kartica" data-id="spavaca-zid"><button type="button" class="kartica-slika" data-otvori="spavaca-zid" aria-label="Otvori rad: Spavaća soba s osvijetljenim uzglavljem"><img src="assets/radovi/spavaca-zid-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Uzglavlje sa skrivenim svjetlom"></button><h3>Spavaća soba s osvijetljenim uzglavljem</h3><p class="kartica-tip">Spavaća soba</p><button type="button" class="veza samo-js" data-dodaj-rad="spavaca-zid" aria-describedby="k-spavaca-zid">Dodaj kao inspiraciju</button><span hidden id="k-spavaca-zid">Spavaća soba s osvijetljenim uzglavljem</span></article>
+    <article class="kartica" data-id="djecija-kreveti"><button type="button" class="kartica-slika" data-otvori="djecija-kreveti" aria-label="Otvori rad: Dječija soba s krevetom na sprat"><img src="assets/radovi/djecija-kreveti-m.webp" width="760" height="603" loading="lazy" decoding="async" alt="Krevet na sprat i radni sto"></button><h3>Dječija soba s krevetom na sprat</h3><p class="kartica-tip">Dječija soba</p><button type="button" class="veza samo-js" data-dodaj-rad="djecija-kreveti" aria-describedby="k-djecija-kreveti">Dodaj kao inspiraciju</button><span hidden id="k-djecija-kreveti">Dječija soba s krevetom na sprat</span></article>
+    <article class="kartica" data-id="djecija-galerija"><button type="button" class="kartica-slika" data-otvori="djecija-galerija" aria-label="Otvori rad: Soba s krevetom na galeriji"><img src="assets/radovi/djecija-galerija-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Sofa ispod kreveta na galeriji"></button><h3>Soba s krevetom na galeriji</h3><p class="kartica-tip">Dječija soba</p><button type="button" class="veza samo-js" data-dodaj-rad="djecija-galerija" aria-describedby="k-djecija-galerija">Dodaj kao inspiraciju</button><span hidden id="k-djecija-galerija">Soba s krevetom na galeriji</span></article>
+    <article class="kartica" data-id="garderoba"><button type="button" class="kartica-slika" data-otvori="garderoba" aria-label="Otvori rad: Ugaona garderoba"><img src="assets/radovi/garderoba-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Ugao garderobe"></button><h3>Ugaona garderoba</h3><p class="kartica-tip">Plakar</p><button type="button" class="veza samo-js" data-dodaj-rad="garderoba" aria-describedby="k-garderoba">Dodaj kao inspiraciju</button><span hidden id="k-garderoba">Ugaona garderoba</span></article>
+    <article class="kartica" data-id="plakar-staklo"><button type="button" class="kartica-slika" data-otvori="plakar-staklo" aria-label="Otvori rad: Plakar s kliznim vratima i ogledalom"><img src="assets/radovi/plakar-staklo-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Otvoren plakar s ogledalom"></button><h3>Plakar s kliznim vratima i ogledalom</h3><p class="kartica-tip">Plakar</p><button type="button" class="veza samo-js" data-dodaj-rad="plakar-staklo" aria-describedby="k-plakar-staklo">Dodaj kao inspiraciju</button><span hidden id="k-plakar-staklo">Plakar s kliznim vratima i ogledalom</span></article>
+    <article class="kartica" data-id="kupatilo-letvice"><button type="button" class="kartica-slika" data-otvori="kupatilo-letvice" aria-label="Otvori rad: Kupatilo s drvenim letvicama"><img src="assets/radovi/kupatilo-letvice-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Umivaonik i osvijetljena niša"></button><h3>Kupatilo s drvenim letvicama</h3><p class="kartica-tip">Kupatilo</p><button type="button" class="veza samo-js" data-dodaj-rad="kupatilo-letvice" aria-describedby="k-kupatilo-letvice">Dodaj kao inspiraciju</button><span hidden id="k-kupatilo-letvice">Kupatilo s drvenim letvicama</span></article>
+    <article class="kartica" data-id="swissotel"><button type="button" class="kartica-slika" data-otvori="swissotel" aria-label="Otvori rad: Swissôtel Sarajevo"><img src="assets/radovi/swissotel-m.webp" width="620" height="620" loading="lazy" decoding="async" alt="Soba s pregradom od drvene rešetke"></button><h3>Swissôtel Sarajevo</h3><p class="kartica-tip">Poslovni prostor</p><button type="button" class="veza samo-js" data-dodaj-rad="swissotel" aria-describedby="k-swissotel">Dodaj kao inspiraciju</button><span hidden id="k-swissotel">Swissôtel Sarajevo</span></article>
+    <article class="kartica" data-id="ipsa"><button type="button" class="kartica-slika" data-otvori="ipsa" aria-label="Otvori rad: IPSA Institut"><img src="assets/radovi/ipsa-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Sala za sastanke"></button><h3>IPSA Institut</h3><p class="kartica-tip">Poslovni prostor</p><button type="button" class="veza samo-js" data-dodaj-rad="ipsa" aria-describedby="k-ipsa">Dodaj kao inspiraciju</button><span hidden id="k-ipsa">IPSA Institut</span></article>
+    <article class="kartica" data-id="taylor"><button type="button" class="kartica-slika" data-otvori="taylor" aria-label="Otvori rad: Taylor Transportation"><img src="assets/radovi/taylor-m.webp" width="760" height="502" loading="lazy" decoding="async" alt="Recepcija i drveni zid"></button><h3>Taylor Transportation</h3><p class="kartica-tip">Poslovni prostor</p><button type="button" class="veza samo-js" data-dodaj-rad="taylor" aria-describedby="k-taylor">Dodaj kao inspiraciju</button><span hidden id="k-taylor">Taylor Transportation</span></article>
+    <article class="kartica" data-id="optika"><button type="button" class="kartica-slika" data-otvori="optika" aria-label="Otvori rad: Uređenje optike"><img src="assets/radovi/optika-m.webp" width="760" height="428" loading="lazy" decoding="async" alt="Prodajni prostor s policama i pultovima"></button><h3>Uređenje optike</h3><p class="kartica-tip">Poslovni prostor</p><button type="button" class="veza samo-js" data-dodaj-rad="optika" aria-describedby="k-optika">Dodaj kao inspiraciju</button><span hidden id="k-optika">Uređenje optike</span></article>
+    <article class="kartica" data-id="celje"><button type="button" class="kartica-slika" data-otvori="celje" aria-label="Otvori rad: Prodavnica nakita Celje"><img src="assets/radovi/celje-m.webp" width="412" height="620" loading="lazy" decoding="async" alt="Vitrine u nizu"></button><h3>Prodavnica nakita Celje</h3><p class="kartica-tip">Poslovni prostor</p><button type="button" class="veza samo-js" data-dodaj-rad="celje" aria-describedby="k-celje">Dodaj kao inspiraciju</button><span hidden id="k-celje">Prodavnica nakita Celje</span></article>
+  <!--/kartice--></div>
+  <div class="radovi-dno"><button type="button" class="dugme okvir samo-js" id="jos-radova">Prikaži sve radove</button><p id="sluzbene"><a href="#proizvodi">Svi proizvodi</a> <a href="#poslovni">Poslovni prostori</a></p></div>
+</div></section>
+
+<section class="odjeljak usluge" id="usluge" aria-labelledby="usluge-n"><div class="red">
+  <div class="uvod"><h2 id="usluge-n">Šta radimo</h2></div>
+  <div class="usl-m">
+    <a href="#proizvodi"><img src="assets/radovi/crna-drvo-3.webp" width="1280" height="848" loading="lazy" alt="Crna kuhinja s drvenim donjim elementima i otokom"><h3>Kuhinje i namještaj</h3><p>Kuhinje, dnevni boravci, spavaće i dječije sobe, plakari i kupatila.</p></a>
+    <a href="#poslovni"><img src="assets/radovi/ipsa-1.webp" width="1280" height="845" loading="lazy" alt="Sala za sastanke s dugim stolom"><h3>Poslovni prostori</h3><p>Kancelarije, hoteli i ugostiteljstvo, banke, apoteke, optike i zlatare.</p></a>
+    <a href="#kljuc-u-ruke"><img src="assets/radovi/hrast-mermer-3.webp" width="1280" height="845" loading="lazy" alt="Kuhinja s visokim drvenim elementima i svijetlim poluotokom"><h3>Ključ u ruke</h3><p>Od idejnog rješenja do predaje. Složite cijeli dom, prostoriju po prostoriju.</p></a>
+  </div>
+  <ul class="cinj-l" id="cinjenice"><li><strong>5 godina garancije</strong>na naš namještaj.</li><li><strong>Vlastiti pogon</strong>s CNC mašinama HOMAG, vezanim za projektante.</li><li><strong>BiH i Evropska unija</strong>Radimo za domaće tržište i za izvoz.</li></ul>
+</div></section>
+
+<section class="kako" id="kako-radimo" aria-labelledby="kako-n">
+<noscript><i id="kljuc-u-ruke"></i></noscript>
+  <div class="kako-traka" id="kako-traka">
+    <div class="kako-scena" id="kako-scena"><canvas id="kako-platno" aria-hidden="true"></canvas></div>
+    <div class="red kako-red">
+      <div class="kako-uvod"><h2 id="kako-n">Kako radimo</h2><p>Ključ u ruke, u pet koraka.</p></div>
+      <ol class="koraci">
+        <li><h3>Konsultacije</h3><p>Razgovor u salonu, na terenu ili online. Prolazimo kroz vaše mjere, želje i način na koji koristite prostor.</p></li>
+        <li><h3>Idejno rješenje</h3><p>Tim razrađuje raspored. Ova usluga može uključiti 3D vizualizaciju i tehničke nacrte.</p></li>
+        <li><h3>Materijali i ponuda</h3><p>Birate fronte, ploče i okove, a zatim dobijate ponudu za dogovoreni obim.</p></li>
+        <li><h3>Realizacija</h3><p>Izrada i montaža uz osobu koja vodi projekt i javlja vam kako radovi napreduju.</p></li>
+        <li><h3>Predaja prostora</h3><p>Zajednički završni pregled. Prostor preuzimate spreman za korištenje.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="odjeljak reference" id="reference-sazeto" aria-labelledby="reference-n"><div class="red">
+  <div class="uvod"><h2 id="reference-n">Dizajn enterijera i opremanje korporativnih i komercijalnih prostora</h2><a class="dugme okvir" href="#reference">Sve reference</a></div>
+</div>
+<div class="logo-traka samo-js" id="logo-traka"></div>
+<div class="red ut-poc samo-js" id="utisci-novo"></div>
+</section>
+
+<section class="odjeljak blog-saz samo-js" id="blog-sazeto" aria-labelledby="blog-n"><div class="red">
+  <div class="uvod"><h2 id="blog-n">Za čitanje prije dogovora</h2><a class="dugme okvir" href="#blog">Svi članci</a></div>
+  <ul class="bl-mreza" id="blog-novo"></ul>
+</div></section>
+
+<noscript><div class="red bez-js"><section id="proizvodi"><h2 id="poslovni">Proizvodi i poslovni prostori</h2><ul><li>Kuhinje po mjeri. Uz jedan zid, u uglu, s otokom ili šankom.</li><li>Kuhinje od naprednih materijala. Mirne ravne plohe, tanke ploče, sakriveno svjetlo.</li><li>Retro kuhinje. Fronte s okvirom, vitrine i boja koja se pamti.</li><li>Dnevni boravak. TV zid, police, komode i klupe po mjeri.</li><li>Spavaće sobe. Krevet, uzglavlje, noćni ormarići i ormar.</li><li>Dječije sobe. Kreveti na sprat, radni stolovi i mnogo odlaganja.</li><li>Plakari i garderobe. Klizni, s krilima, otvoreni ili ispod kosine.</li><li>Kupatila. Ormarići, ogledala i niše koje podnose vlagu.</li><li>Kancelarije. Recepcije, radna mjesta i sale za sastanke.</li><li>Hoteli i ugostiteljstvo. Hotelske sobe, kafići, barovi i restorani.</li><li>Banke. Šalteri, savjetnički stolovi i čekanje.</li><li>Apoteke. Police, stalci, pultovi i izlozi.</li><li>Optike. Zidovi s naočalama i stolovi za savjet.</li><li>Zlatare. Vitrine koje pokažu nakit i čuvaju ga.</li><li>Saloni, prodavnice i ostalo. Frizerski i beauty saloni, moda, parfimerije.</li></ul></section><section id="reference"><h2>Reference</h2><ul><li><strong>Swissôtel Sarajevo</strong>, Hotel, Sarajevo City Center</li><li><strong>Mövenpick Sarajevo</strong>, Hotel, Sarajevo</li><li><strong>Novotel Sarajevo</strong>, Hotel, Sarajevo</li><li><strong>NLB Banka</strong>, Sjedište u Sarajevu i filijale u Mostaru, Goraždu, Lukavcu, Čeliću i Doboju, BiH</li><li><strong>IPSA Institut</strong>, Konsultantska firma, Sarajevo</li><li><strong>Strabag</strong>, Građevinska kompanija, Sarajevo</li><li><strong>Comtrade Group</strong>, Sjedište u Sarajevu i filijala u Banjoj Luci, BiH</li><li><strong>UNDP</strong>, Ured Razvojnog programa UN, Sarajevo</li><li><strong>OHR</strong>, Ured visokog predstavnika, Sarajevo</li><li><strong>Općina Novo Sarajevo</strong>, Općinski ured, Sarajevo</li><li><strong>Anadoly</strong>, Novinska agencija, Sarajevo</li><li><strong>Muzej Oružanih snaga BiH</strong>, Muzej, Sarajevo</li><li><strong>Apoteke Sarajevo</strong>, Apoteka Sarajevo, javni objekat, Sarajevo</li><li><strong>Centralna apoteka</strong>, Javni objekat, Sarajevo</li><li><strong>Dr. Sefić</strong>, Oftalmološka klinika, Sarajevo</li><li><strong>Apomedical</strong>, Ured</li><li><strong>Dr. Al Tawil</strong>, Poliklinika, Sarajevo</li><li><strong>L’Occitane</strong>, Prirodna kozmetika, Sarajevo City Center</li><li><strong>Gema</strong>, Prodavnica odjeće u SCC-u i Bingo City Centru, Sarajevo i Tuzla</li><li><strong>Zlatarna Celje</strong>, Prodavnica nakita, Mercator Family Shopping Mall, Sarajevo</li><li><strong>Zlatarna Dar</strong>, Prodavnice nakita: Alta, Stara čaršija i SCC, Sarajevo</li><li><strong>Heta</strong>, Satovi i nakit, Sarajevo</li><li><strong>Martimex</strong>, Prodavnica parfema, Sarajevo</li><li><strong>KM Trade</strong>, Salon specijalne opreme, Sarajevo</li><li><strong>Dodir</strong>, Beauty salon, Sarajevo</li><li><strong>KS</strong>, Lanac frizerskih salona, Sarajevo</li><li><strong>Eona</strong>, Ženska odjeća, Sarajevo</li><li><strong>KreArtivci</strong>, Prodajni štand, Sarajevo City Center</li><li><strong>Park Prinčeva</strong>, Restoran, Sarajevo</li><li><strong>Logos</strong>, Lanac restorana, Široki Brijeg</li><li><strong>Octans</strong>, Coffee bar, Luksemburg</li><li><strong>Bellamy</strong>, Caffe bar i kuhinja, Luksemburg</li><li><strong>Gatsby &amp; White</strong>, Osiguravajuća kuća, Luksemburg</li><li><strong>Taylor Transportation</strong>, Sjedište firme, Sarajevo</li><li><strong>Panamera</strong>, Stambena zgrada, Sarajevo</li><li><strong>M-Investment Group</strong>, Stambeni kompleks, Sarajevo</li><li><strong>Country Side Resort</strong>, Stambeni kompleks, Rawasi Real Estate</li><li><strong>Frutis Apartments</strong>, Apartmani za najam, Bjelašnica</li><li><strong>BP Apartments</strong>, Apartmani za najam, Bjelašnica</li><li><strong>Swiss Eco Wohnraum</strong>, Švicarska</li></ul></section><section id="blog"><h2>Blog</h2><ul><li>Hotel koji cijeli govori istim jezikom</li><li>Moderno kupatilo koje je lako održavati</li><li>Šta zaista dobijate s uslugom „ključ u ruke“</li><li>Minimalizam u stanu, bez hladnoće</li><li>Stan na Stupu: arhitektica i proizvodnja za istim stolom</li><li>Od ploče do kuhinje: šta se dešava u radionici</li><li>Penthouse u planini: drvo, crni metal i puno zraka</li><li>Japandi stan u Sarajevo Toweru</li><li>Retro kuhinja koja služi svaki dan</li><li>Kako razgovarati s arhitektom</li><li>Dvije kuhinje, dva pristupa materijalima</li><li>Zašto se kuhinja prvo pravi na ekranu</li><li>IPSA Institut: sala za sastanke sa stolom od šest metara</li><li>Zelena kuhinja s dahom Maroka</li><li>Mala tamna kuhinja sa svakim centimetrom na poslu</li><li>Bijela kuhinja visokog sjaja i otok s nišom</li><li>Saradnja sa Sarajevo Towerom: stan opremljen do posljednje zavjese</li><li>Zimski apartman koji grije i kad kamin ne gori</li><li>Pet razloga za kuhinju po mjeri</li><li>Kuhinja po mjeri u pet koraka</li><li>River Walk na Ilidži: više od petnaest kuhinja u jednoj zgradi</li><li>Prije i poslije: kuhinja u dekoru drveta</li><li>Kvarc na radnoj ploči: kada se isplati</li><li>Mala kuhinja: pet ideja koje rade</li><li>Pogon u kojem nacrt ide pravo na mašinu</li><li>Swissôtel Sarajevo: orijent i Švicarska u istoj sobi</li><li>Kuhinja kao mjesto gdje se dan dešava</li><li>M.O.W. 2019: naš štand u Bad Salzuflenu</li><li>Sarajevo 4 Walls: kuhinja od kamena u Zetri</li><li>Pedeset apartmana na Ilidži, jedan enterijer</li><li>Gatsby & White: kancelarije u zaštićenoj zgradi</li><li>Octans: bar od bakra, opeke i tamnoplave</li><li>Panamera na Ilidži: više od sto stanova</li></ul></section></div></noscript>
+
+<section class="odjeljak pitanja" id="pitanja" aria-labelledby="pitanja-n"><div class="red pitanja-red">
+  <div><h2 id="pitanja-n">Prije dogovora</h2><p class="pit-u">Kratki odgovori na ono što se najčešće pita prije prvog razgovora.</p></div>
+  <div class="cesta">
+    <details open><summary>Kako da izmjerim prostor?</summary><p>Mjerite od ugla do ugla, uz unutrašnju stranu zida. Za prozor i vrata krenite od ugla koji je na planu označen tačkom i izmjerite do bliže ivice, a zatim širinu. Mjere upisujete u centimetrima.</p></details>
+    <details><summary>Mogu li poslati upit bez mjera?</summary><p>Da. Prostor se otvara s početnim mjerama, a uz mjere možete označiti „Ne znam mjere“. To se jasno vidi i u PDF-u, pa tim zna da prvo treba izmjeriti prostor.</p></details>
+    <details><summary>Mogu li dodati postojeći tlocrt ili fotografije?</summary><p>Da. Kad šaljete upit, uz PDF iz planera u isti e-mail dodajte svoj tlocrt ili fotografije. Možete ih i donijeti u salon.</p></details>
+    <details><summary>Kada saznajem cijenu i rok?</summary><p>Cijena i rok zavise od provjerenih mjera, izbora materijala i obima usluge. Dobijate ih nakon što tim s vama prođe te tri stavke.</p></details>
+    <details><summary>Mogu li spojiti ideje iz više radova?</summary><p>Da. U upit možete dodati do tri rada i uz svaki napisati šta vam se na njemu sviđa.</p></details>
+    <details><summary>Da li je skica iz planera konačna?</summary><p>Nije. Skica služi za prvi razgovor. Konačne mjere tim potvrđuje prije izrade.</p></details>
+  </div>
+</div></section>
+
+<section class="kontakt" id="kontakt" aria-labelledby="kontakt-n"><div class="red kontakt-red">
+  <div><h2 id="kontakt-n">Razgovarajmo o vašem prostoru</h2>
+    <p id="kontakt-kontekst" class="kontekst" hidden></p>
+    <p class="kontakt-uvod">Pozovite ili pišite, pa dogovorite termin dolaska.</p>
+    <div class="radnje"><a class="dugme veliko svijetlo" id="kontakt-mail" href="mailto:info@novaambienta.com?subject=Upit%20za%20razgovor&amp;body=Dobar%20dan%2C%0A%0A%C5%BDelim%20dogovoriti%20razgovor.%0A%0AProstor%3A%0AGrad%3A%0ATelefon%3A%0A">Napiši e-mail</a><a class="dugme veliko okvir na-tamnom" href="#planer">Složi prostor</a></div></div>
+  <div class="kontakt-podaci">
+    <a class="kontakt-veliko" href="tel:+38733208534">+387 33 208 534</a>
+    <a class="kontakt-veliko" href="mailto:info@novaambienta.com">info@novaambienta.com</a>
+    <address>NovaAmbienta d.o.o.<br>Nedima Filipovića 3, Novo Sarajevo<br>71000 Sarajevo, BiH</address>
+    <p><a class="veza" href="https://www.google.com/maps/search/?api=1&amp;query=NovaAmbienta%2C%20Nedima%20Filipovi%C4%87a%203%2C%20Sarajevo" target="_blank" rel="noopener">Otvori mapu</a></p>
+  </div>
+</div></section>
+</main>
+
+<footer class="noga"><div class="red noga-red"><a class="znak" href="#pocetak" aria-label="NovaAmbienta, početna">Nova<span>Ambienta</span><i></i></a><small>Prijedlog stranice s planerom · Taktmera</small><nav class="noga-v" aria-label="Podnožje"><a class="veza" href="#reference">Reference</a><a class="veza" href="#utisci">Utisci klijenata</a><a class="veza" href="#kontakt">Kontakt</a></nav></div></footer>
+
+<div class="traka-dno" id="traka-dno"><a class="dugme okvir" href="tel:+38733208534">Pozovi</a><a class="dugme" href="#planer">Složi svoj prostor</a></div>
+
+<dialog id="rad" class="rad" aria-labelledby="rad-n"><div class="rad-okvir">
+  <button type="button" class="ikona zatvori" id="rad-zatvori" aria-label="Zatvori">×</button>
+  <div class="rad-slike"><div class="rad-pozornica" id="rad-pozornica"></div><button type="button" class="ikona rad-l" id="rad-prije" aria-label="Prethodna slika">‹</button><button type="button" class="ikona rad-d" id="rad-poslije" aria-label="Sljedeća slika">›</button><p id="rad-potpis" aria-live="polite"></p></div>
+  <div class="rad-tekst"><p class="rad-tip" id="rad-tip"></p><h2 id="rad-n"></h2><p id="rad-opis"></p><div id="rad-sicice" class="sicice"></div>
+    <div class="radnje" id="rad-radnje"></div><div id="rad-dijelovi"></div><p><a class="veza" id="rad-izvor" href="#proizvodi">Više ovakvih radova</a></p></div>
+</div></dialog>
+<dialog id="pitaj" class="pitaj" aria-labelledby="pitaj-n"><h2 id="pitaj-n"></h2><p id="pitaj-t"></p><div class="radnje" id="pitaj-r"></div></dialog>
+<div class="poruka" id="poruka" role="status" aria-live="polite"></div>
+</body>
+</html>
